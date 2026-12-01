@@ -1,2 +1,3 @@
 # ModernizeAI-Demo
-https://modernizeai-demo.rahulkhanna1086.chatgpt.site
+
+[Open the ModernizeAI Workbench](https://mainframe-modernization-ai-workbench.ai.studio/)
